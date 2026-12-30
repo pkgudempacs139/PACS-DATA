@@ -1,0 +1,26 @@
+{
+  "name": "pacs-handover-w139",
+  "version": "1.0.0",
+  "description": "PACS Handover System — The P.K. Gudem PACS Ltd. W/139",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.pkgudem.pacs.handover",
+    "productName": "PACS Handover W139",
+    "files": [
+      "main.js",
+      "index.html",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
